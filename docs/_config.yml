@@ -1,0 +1,20 @@
+theme: minima
+markdown: kramdown
+
+title: Denoising Particle Filters
+author: "{lennart.roestel,berthold.baeuml}@tum.de"
+
+baseurl: "/DnPF"
+
+header_pages: []
+
+include:
+    - _pages
+
+plugins:
+  - jekyll-redirect-from
+
+exclude:
+    - .gitignore
+    - Gemfile
+    - README.md

@@ -1,0 +1,18 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@import
+  "minima/skins/{{ site.minima.skin | default: 'classic' }}",
+  "minima/initialize";
+
+
+.site-title {
+  font-size: 1.59rem;
+}
+
+.youtube-video {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  height: auto;
+}
